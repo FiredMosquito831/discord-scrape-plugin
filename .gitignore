@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+exports/
+chat_dump*.json
+screenshots/
+*.bak-*

@@ -1,0 +1,8 @@
+{
+  "name": "discord-scrape",
+  "description": "Scrape Discord channels through an already logged-in browser into a complete, audited proof bundle: HTML viewer, txt, jsonl and a user / replied-to / message / time / message-id transcript, with gap repair, density/continuity audits and a deleted-message sweep.",
+  "version": "1.0.0",
+  "author": {
+    "name": "FiredMosquito831"
+  }
+}

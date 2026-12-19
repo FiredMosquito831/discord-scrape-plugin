@@ -1,0 +1,13 @@
+{
+  "name": "discord-scrape-marketplace",
+  "owner": {
+    "name": "FiredMosquito831"
+  },
+  "plugins": [
+    {
+      "name": "discord-scrape",
+      "source": "./",
+      "description": "Scrape Discord channels through an already logged-in browser into a complete, audited proof bundle: HTML viewer, txt, jsonl and a user / replied-to / message / time / message-id transcript, with gap repair, density/continuity audits and a deleted-message sweep."
+    }
+  ]
+}
